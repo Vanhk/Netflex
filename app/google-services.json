@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620850266124",
+    "project_id": "netflex-fd2d9",
+    "storage_bucket": "netflex-fd2d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620850266124:android:3a9361c25c95b05256ee29",
+        "android_client_info": {
+          "package_name": "com.example.netflexv1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWcWdgUwM0EnwKmA7woKWmYSv86PFxYaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
